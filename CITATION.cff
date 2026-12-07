@@ -1,0 +1,74 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ce logiciel, merci de le citer comme suit."
+type: software
+title: "SpectroMapper — analyse topologique de données spectroscopiques (Mapper)"
+abstract: >-
+  Application (interface Dash) et bibliothèque de mise en forme, de traitement
+  et d'analyse topologique de données (TDA, algorithme Mapper) pour spectres
+  infrarouge OPTIR et Raman, développée par Tom Faron (Master MIGS,
+  Université Bourgogne Europe) dans le cadre d'un stage de Master 2 à
+  l'UMR PAM (Institut Agro Dijon). Ce travail s'inscrit dans la suite du projet
+  DATA-MOD-STO4FOOD (PI : Pierre-Yves Louis, laboratoire PAM, Institut Agro
+  Dijon), explorant l'usage de l'analyse topologique de données pour
+  l'analyse de données spectroscopiques ; les données OPTIR/Raman ont été
+  apportées par Pascale Winckler.
+identifiers:
+  - type: other
+    value: "ANER 2022-Y-13880 / 2022-Y-13882"
+    description: >-
+      Projet d'accueil d'équipe DATA-MOD-STO4FOOD (Région
+      Bourgogne-Franche-Comté, dispositif ANER, laboratoire PAM, Institut
+      Agro Dijon), cité ici comme contexte et antériorité scientifique de
+      ce travail, et non comme financement direct de ce logiciel.
+authors:
+  - family-names: "Faron"
+    given-names: "Tom"
+    orcid: "https://orcid.org/0009-0002-6824-4282"   
+version: "1.0.0"
+date-released: "2026-12-07"
+doi: "10.5281/zenodo.24944232"
+repository-code: "https://github.com/farontom/appli_TDA_spore_bacillus_subtilis"
+license: MIT
+keywords:
+  - spectroscopie
+  - OPTIR
+  - Raman
+  - analyse topologique de données
+  - TDA
+  - Mapper
+  - microbiologie
+  - chimiométrie
+references:
+  - type: data
+    title: "Spectres infrarouges OPTIR et RAMAN de spores bactériennes du genre Bacillus"
+    authors:
+      - family-names: "Winckler"
+        given-names: "Pascale"
+        orcid: "https://orcid.org/0000-0001-6145-3669"
+      - family-names: "Sarkees"
+        given-names: "Elie"
+        orcid: "https://orcid.org/0000-0003-1731-8210"
+    doi: "10.25666/DATAUBFC-2026-07-15-07"
+    url: "https://search-data.ubfc.fr/FR-13002091000019-2026-07-15-07_Infrared-OPTIR-and-Raman-spectra-of-Bacillus.html"
+    license: "CC-BY-NC-SA-4.0"
+    institution:
+      name: "Institut Agro Dijon — UMR PAM (Procédés alimentaires et microbiologiques)"
+    notes: >-
+      Jeu de données utilisé pour développer et valider le code ; non
+      redistribué dans ce dépôt. Acquis sur le microscope OPTIR mIRage LS
+      (plateforme d'imagerie DImaCell, Dijon), projets MIREXSPO et TRANSBIO
+      2024 (Région Bourgogne-Franche-Comté). Éditeur : dataUBFC.
+  - type: thesis
+    title: >-
+      Résistance des spores de Bacillus subtilis face aux UV -
+      Implication du DPA et caractérisation par microscopie photonique
+    authors:
+      - family-names: "Dikec"
+        given-names: "Jonathan"
+    year: 2022
+    thesis-type: "Thèse de doctorat"
+    institution:
+      name: "Université de Bourgogne"
+    notes: >-
+      Thèse antérieure constituant une base scientifique pour les
+      développements méthodologiques présentés dans ce dépôt.
